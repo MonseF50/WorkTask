@@ -1,0 +1,23 @@
+<h2 mat-dialog-title>Add {{title}}</h2>
+<mat-dialog-content class="mat-typography">
+    <form>
+        <mat-form-field appearance="fill" class="full-width d-block">
+            <mat-label>English Name</mat-label>
+            <input matInput [(ngModel)]="data.eName" name="eName" required />
+        </mat-form-field>
+
+        <mat-form-field appearance="fill" class="full-width d-block">
+            <mat-label>Arabic Name</mat-label>
+            <input matInput [(ngModel)]="data.aName" name="aName" required />
+        </mat-form-field>
+        <mat-form-field appearance="fill" class="full-width d-block">
+            <mat-label>Sallery</mat-label>
+            <input type="number" matInput [(ngModel)]="data.sallery" name="sallery" required />
+        </mat-form-field>
+    </form>
+</mat-dialog-content>
+<mat-dialog-actions align="end">
+    <button matButton mat-dialog-close>Cancel</button>
+    <button matButton (click)="add()" [mat-dialog-close]="closeDialgo" class="bg-primary text-white"
+        cdkFocusInitial>Add</button>
+</mat-dialog-actions>
